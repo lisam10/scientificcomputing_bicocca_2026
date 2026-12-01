@@ -1,0 +1,8 @@
+name: Egocentric Action 
+run-name: ${{ github.actor }} is egocentric
+on: [commit]
+
+jobs:
+    Check-README:
+        runs-on: ubuntu-latest
+        steps: #install the repo, check if name is in read me then do stuff
